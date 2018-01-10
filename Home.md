@@ -5,5 +5,5 @@ It is used to select, visualize and analyze the raw data obtained with the setup
 PIRENEA is part of the [Nanocosmos](http://www.icmm.csic.es/nanocosmos/) project.
 
 ## Howto use the <U>**_sofa_**</U> package
-1. [Installation](https://github.com/odile9999/tools/wiki/1.-Installation)
+1. [Installation](https://github.com/odile9999/sofa/wiki/1.-Installation)
 1. [files.py](https://github.com/odile9999/tools/wiki/2.-files.py) : a script to manage the PIRENEA data files
