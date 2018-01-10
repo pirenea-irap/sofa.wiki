@@ -1,4 +1,4 @@
-[[images/logo_tools.jpg]]
+[[images/logo_sofa.jpg]]
 ## Description of the <U>**_sofa_**</U> package
 The sofa package is a standalone application with a GUI written in Python.<br>
 It is used to select, visualize and analyze the raw data obtained with the setup [PIRENEA](http://www.irap.omp.eu/observations/explabo/nanograins/pirenea).<br>
