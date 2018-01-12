@@ -1,9 +1,9 @@
-[[images/logo_sofa.png]]
-## Description of the <U>**_sofa_**</U> package
-The sofa package is a standalone application with a GUI written in Python.<br>
-It is used to select, visualize and analyze the raw data obtained with the setup [PIRENEA](http://www.irap.omp.eu/observations/explabo/nanograins/pirenea).<br>
-PIRENEA is part of the [Nanocosmos](http://www.icmm.csic.es/nanocosmos/) project.
+_**sofa**_ | [[images/logo_sofa.png]]
+--- | --- 
 
-## Howto use the <U>**_sofa_**</U> package
-1. [Installation](https://github.com/odile9999/sofa/wiki/1.-Installation)
-1. [User Manual](https://github.com/odile9999/sofa/wiki/2.-User-Manual)
+## What is **_sofa_** ?
+The sofa package is a standalone application with a GUI, written in Python 3.x and PyQt5.
+
+## What is **_sofa_** for ?
+* The sofa package is used to select, visualize and analyze the raw data obtained with the setup [PIRENEA](http://www.irap.omp.eu/observations/explabo/nanograins/pirenea).
+* PIRENEA is part of the [Nanocosmos](http://www.icmm.csic.es/nanocosmos/) project.
